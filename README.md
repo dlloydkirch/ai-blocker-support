@@ -5,7 +5,8 @@ A browser extension for Chrome, Edge and Firefox that spots AI-generated images,
 ## Get it
 
 - **Firefox:** [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/ai-detector-blocker/)
-- **Chrome and Edge:** the Chrome Web Store listing is in review. Until then, install a release by hand (below).
+- **Chrome:** [Chrome Web Store](https://chromewebstore.google.com/detail/ai-detector-blocker/peedgegfjcfnengdcmppdcfbmijinjen)
+- **Edge:** install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/ai-detector-blocker/peedgegfjcfnengdcmppdcfbmijinjen) after turning on **Allow extensions from other stores** when Edge asks.
 
 ## Links
 
