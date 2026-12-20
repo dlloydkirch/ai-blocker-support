@@ -21,10 +21,10 @@ If you choose to add an API key for a deep-check service in Settings, the extens
 
 | Service | What is sent | Website |
 |---|---|---|
-| Hive | the image (or its web address), or a frame captured from a video | <https://thehive.ai> |
-| Sightengine | the image (or its web address), or a video frame | <https://sightengine.com> |
+| Hive | the image (or its web address), or up to four frames of an animation or video | <https://thehive.ai> |
+| Sightengine | the image (or its web address), or up to four frames of an animation or video | <https://sightengine.com> |
 | GPTZero | the text being checked | <https://gptzero.me> |
-| Anthropic (Claude) | the image, video frame or text, plus the reasons the extension already found and the page address | <https://www.anthropic.com/legal/privacy> |
+| Anthropic (Claude) | the image, up to four animation or video frames, or text, plus the reasons the extension already found and the page address | <https://www.anthropic.com/legal/privacy> |
 
 Content is sent directly from your browser to the service you chose, using your own account and API key. The developer never receives it. Those services handle it under their own privacy policies (linked from their websites) and your agreement with them. In Firefox, the extension asks for your permission before any content is shared this way.
 
